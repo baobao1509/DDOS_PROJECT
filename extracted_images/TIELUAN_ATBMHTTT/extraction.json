@@ -1,0 +1,9 @@
+{
+  "source": "/home/victus/Downloads/TIELUAN_ATBMHTTT .pdf",
+  "source_sha256": "d3d7ffaa644cbda601cbcd52f4aecf4c8708d53ac6a6aab1e900cb6b5a064200",
+  "pdf_pages": 46,
+  "images": 30,
+  "masks": 2,
+  "method": "Poppler pdfimages -png; original pixel dimensions; repeated images retained per page",
+  "note": "Page numbers refer to PDF pages, not printed page labels. Alpha masks stored separately in masks/. Contact sheet is only a preview."
+}

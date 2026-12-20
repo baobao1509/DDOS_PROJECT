@@ -1,0 +1,114 @@
+{
+  "downloaded_on": "2026-10-02",
+  "source": "https://www.unb.ca/cic/datasets/ddos-2019.html",
+  "files": [
+    {
+      "path": "CSV-01-12/01-12/DrDoS_DNS.csv",
+      "name": "DrDoS_DNS.csv",
+      "bytes": 2133307948,
+      "sha256": "eee1a2cf10be29129f00930e250236c237b97d2941e8cea766006db82047df83"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_LDAP.csv",
+      "name": "DrDoS_LDAP.csv",
+      "bytes": 917302277,
+      "sha256": "fbc836bfb01d9eb5f5a2b4aae3428d7c17f449ede5466273249a9ce6095338b0"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_MSSQL.csv",
+      "name": "DrDoS_MSSQL.csv",
+      "bytes": 1889181756,
+      "sha256": "534ebd8bb98a571b6e0a65a65091cb22b09156fa4db82e5752a92df02ea5402b"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_NTP.csv",
+      "name": "DrDoS_NTP.csv",
+      "bytes": 645008606,
+      "sha256": "b4ae33b2a22975f2c4c8b0e2bfc501fee38dae274dca37d4b01010de059c9c2c"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_NetBIOS.csv",
+      "name": "DrDoS_NetBIOS.csv",
+      "bytes": 1697479829,
+      "sha256": "b0dbf6d712a021380cade45f753531a5860d0bfd4d338b4013ea5566d968329e"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_SNMP.csv",
+      "name": "DrDoS_SNMP.csv",
+      "bytes": 2172579815,
+      "sha256": "a74a411a37fbb1a4d4acd20bb8a7e93714992e34d9fb08b3b2c5e1795c867eb7"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_SSDP.csv",
+      "name": "DrDoS_SSDP.csv",
+      "bytes": 1252686219,
+      "sha256": "0bc1a2bb6dbef3851b7a2177ef74bd801dcf592b69ef5bbe5044821e695423c1"
+    },
+    {
+      "path": "CSV-01-12/01-12/DrDoS_UDP.csv",
+      "name": "DrDoS_UDP.csv",
+      "bytes": 1506039371,
+      "sha256": "85c54bf54f987586e1d8da14b76d1167baa4636755cae24e648067e5242d679a"
+    },
+    {
+      "path": "CSV-01-12/01-12/Syn.csv",
+      "name": "Syn.csv",
+      "bytes": 637312127,
+      "sha256": "05a272a7005be14262d3929ad16877db42fc74a03032a3a5b58d0230ab08896a"
+    },
+    {
+      "path": "CSV-01-12/01-12/TFTP.csv",
+      "name": "TFTP.csv",
+      "bytes": 9302011115,
+      "sha256": "b56314cca3f68c9027e9fa684c7c565df6fc5c510c87f12b1c00390364e44d7c"
+    },
+    {
+      "path": "CSV-01-12/01-12/UDPLag.csv",
+      "name": "UDPLag.csv",
+      "bytes": 157968770,
+      "sha256": "f67708a8462509932759ffed7eb92dca0f423267609d1be38a461708d4ea5b7e"
+    },
+    {
+      "path": "CSV-03-11/03-11/LDAP.csv",
+      "name": "LDAP.csv",
+      "bytes": 871398918,
+      "sha256": "d1cfc7cb9252b73d9789f7307d7583be9c3a8e90ee9c096eefe8b0d3d8be23c3"
+    },
+    {
+      "path": "CSV-03-11/03-11/MSSQL.csv",
+      "name": "MSSQL.csv",
+      "bytes": 2386225228,
+      "sha256": "d13cf30e7b987f7e916c54643f2e03dd4c31fc4b2051be175d5ee83d392d8f88"
+    },
+    {
+      "path": "CSV-03-11/03-11/NetBIOS.csv",
+      "name": "NetBIOS.csv",
+      "bytes": 1418468105,
+      "sha256": "ddd2e8cd76c125e1d93094af519845e2ed1eaf44edcd3f783b3a9dee638a5e1e"
+    },
+    {
+      "path": "CSV-03-11/03-11/Portmap.csv",
+      "name": "Portmap.csv",
+      "bytes": 78611080,
+      "sha256": "d0148da21f3c645b32b21b59386721eddd497a16e3de4e2950391e575fca2e28"
+    },
+    {
+      "path": "CSV-03-11/03-11/Syn.csv",
+      "name": "Syn.csv",
+      "bytes": 1877372065,
+      "sha256": "603648e7c56e9232b6d647470dc01b6451502c594a4ebf235b45103edb5e545a"
+    },
+    {
+      "path": "CSV-03-11/03-11/UDP.csv",
+      "name": "UDP.csv",
+      "bytes": 1792797298,
+      "sha256": "27e262e851f12a5fc29cd433fec53a63e9e8fc3cfdc1a1d78f77995bd175a59b"
+    },
+    {
+      "path": "CSV-03-11/03-11/UDPLag.csv",
+      "name": "UDPLag.csv",
+      "bytes": 319793413,
+      "sha256": "c8a471f56721118dc0c5ae86ae348cd261f81cf7313c08f5bbdf913005ce7ced"
+    }
+  ]
+}

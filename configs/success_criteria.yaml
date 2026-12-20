@@ -1,0 +1,15 @@
+# Dat truoc khi huan luyen. Khong sua sau khi xem ket qua.
+dataset_split: train=01-12, test=03-11
+seeds: [42, 43, 44]
+primary_metrics:
+  recall_attack_min: 0.95        # bat duoc it nhat 95% flow tan cong
+  false_block_rate_max: 0.01     # chan nham toi da 1% flow benign
+  pr_auc_min: 0.95
+stream_metrics:                  # do o buoc replay stream sau nay
+  detection_delay_max_s: 5
+  mitigation_time_max_s: 10
+unseen_family: Portmap           # bao cao rieng, khong dung de tune
+feature_sets:
+  main: "A_behavior = bo 12 cot hang so, Source Port, Destination Port, Inbound"
+  ablation: ["B_plus_ports", "C_plus_ports_inbound"]
+  rationale: "quyet dinh dua tren EDA train, chua xem ket qua test"

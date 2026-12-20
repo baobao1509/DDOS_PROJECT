@@ -1,0 +1,53 @@
+services:
+  attacker:
+    image: python:3.11-slim
+    container_name: ddos-attacker
+    command: sleep infinity
+    volumes:
+      - ./docker/attacker:/app:ro
+      - ./results/live_experiments:/experiments
+      - /tmp:/host_tmp:ro
+    networks:
+      - attack_net
+
+  client:
+    image: python:3.11-slim
+    container_name: ddos-client
+    command: sleep infinity
+    volumes:
+      - ./docker/client:/app:ro
+      - ./results/live_adapt/labels:/adapt
+      - /tmp:/host_tmp:ro
+    networks:
+      - attack_net
+
+  detector:
+    build:
+      context: ./docker/detector
+    container_name: ddos-detector
+    working_dir: /app
+    volumes:
+      - ./docker/detector:/app
+      - ./results:/models:ro
+      - ./results:/experiment_results
+      - /tmp:/host_tmp:ro
+    command: python proxy.py
+    cap_add:
+      - NET_ADMIN
+    networks:
+      - attack_net
+      - victim_net
+
+  victim:
+    image: python:3.11-slim
+    container_name: ddos-victim
+    command: python -m http.server 8080 --bind 0.0.0.0
+    networks:
+      - victim_net
+
+networks:
+  attack_net:
+    driver: bridge
+
+  victim_net:
+    driver: bridge
